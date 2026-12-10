@@ -60,6 +60,7 @@ jobs:
             namespace 'com.ssokcompany.baedalwang'
             compileSdk 35
             defaultConfig { applicationId 'com.ssokcompany.baedalwang'; minSdk 24; targetSdk 35; versionCode 1; versionName '0.1-test' }
+            buildTypes { release { minifyEnabled true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt') } }
           }
           EOF
           cat > android/app/src/main/AndroidManifest.xml <<'EOF'
